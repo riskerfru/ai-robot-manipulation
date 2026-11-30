@@ -11,6 +11,8 @@ The point: one robot cell switches tasks from a sentence, which suits
 cell production (small batches, frequent changeovers). The model is
 never trusted to know the process rules; they are enforced outside it.
 
+**Demo video:** [docs/mobile_cell_demo.mp4](docs/mobile_cell_demo.mp4) (5 min, simulation). It was recorded before the camera-noise, guard-banded inspection and force-check upgrades, so those are not shown. Run `python3 run_mobile.py --web` to see the current version.
+
 **Simulation only (PyBullet). The guardian is not a safety function.**
 The real safety layer would be a certified safety PLC with scanners,
 which is separate from this.
